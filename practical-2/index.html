@@ -1,1 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Event Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 4px;
+            box-sizing: border-box;
+        }
+        .inline-group {
+            margin-top: 8px;
+        }
+        .inline-group label {
+            display: inline;
+            font-weight: normal;
+            margin-right: 12px;
+        }
+        .buttons {
+            margin-top: 18px;
+        }
+        button {
+            padding: 8px 16px;
+            margin-right: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>TechNova 2026 – Registration</h1>
+    <p>Register for the annual inter-department coding, hackathon, and esports fest at Rungta International Skills University, Bhilai.</p>
+    <hr>
 
+    <form action="#" method="post">
+        <label for="name">Participant Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required>
+
+        <label>Event Category:</label>
+        <div class="inline-group">
+            <input type="radio" id="hackathon" name="category" value="Hackathon" required>
+            <label for="hackathon">Hackathon</label>
+
+            <input type="radio" id="coding" name="category" value="Coding">
+            <label for="coding">Competitive Coding</label>
+
+            <input type="radio" id="design" name="category" value="Web Design">
+            <label for="design">Web Design</label>
+        </div>
+
+        <div class="inline-group" style="margin-top: 14px;">
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I accept the event terms and conditions.</label>
+        </div>
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</body>
+</html>
